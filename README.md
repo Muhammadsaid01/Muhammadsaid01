@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.jpg" width="100%" alt="WONDER — Muhammadsaid Nuriddinov" />
 
-# Muhammadsaid Nuriddinov (WONDER)
+# Muhammadsaid Nuriddinov (WONDERBEK)
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Developer;Artificial+Intelligence+Developer;Computer+Vision+%26+Machine+Learning;Building+the+WONDER+Ecosystem;Think+Beyond.+Build+With+Purpose." alt="Typing SVG" />
