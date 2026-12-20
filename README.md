@@ -41,25 +41,40 @@ I am passionate about software engineering, artificial intelligence, entrepreneu
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c,dart" />
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,cpp,c,dart" />
 
-### Full-Stack Development
+### Frontend Development
 
-| Frontend | Backend |
-| :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,materialui&perline=6" /> | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,fastapi,graphql&perline=6" /> |
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,sass,tailwind,materialui" />
 
-### Artificial Intelligence & Mobile
+### Backend Development
 
-| AI & Machine Learning | Mobile Development |
-| :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&perline=6" /> | <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java&perline=6" /> |
+| Java Ecosystem | Node.js Ecosystem | Python Ecosystem |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&perline=4" /> | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql&perline=4" /> | <img src="https://skillicons.dev/icons?i=python,django,fastapi&perline=4" /> |
+| Java, JSP, Servlet, Spring Boot | Node.js, NestJS, Express.js, GraphQL | Python, Django, FastAPI |
 
-### Database, DevOps & Tools
+### Artificial Intelligence & Machine Learning
 
-| Database | DevOps & Development Tools |
-| :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" /> | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,vscode,postman&perline=7" /> |
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,sklearn&perline=8" />
+
+`Computer Vision` `YOLO` `NumPy` `Pandas` `Deep Learning`
+
+### Mobile Development
+
+<img src="https://skillicons.dev/icons?i=java,androidstudio,flutter,dart" />
+
+### Database & ORM
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma,hibernate" />
+
+### DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,bash,git,github" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,androidstudio,postman" />
 
 ---
 
